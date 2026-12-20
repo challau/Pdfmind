@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f9ff">
+  <meta name="description" content="Ask questions across your PDFs and jump straight to the pages behind the answers.">
+  <title>PDFMind · Chat with your PDFs</title>
+  <link rel="icon" href="book.svg" type="image/svg+xml">
+  <style>
+   body{margin:0;background:#f7f9ff}
+   #loading{position:fixed;inset:0;display:grid;place-items:center}
+   #loading img{width:52px;animation:opening 1s ease-in-out infinite alternate}
+   @keyframes opening{to{opacity:.45;transform:translateY(-4px)}}
+  </style>
+</head>
+<body>
+  <div id="loading"><img src="book.svg" alt="Loading PDFMind"></div>
+  <script>window.addEventListener('flutter-first-frame',()=>document.getElementById('loading')?.remove());</script>
+  <script src="reader.js"></script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
